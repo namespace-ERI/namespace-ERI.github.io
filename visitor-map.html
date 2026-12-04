@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; script-src 'unsafe-inline'; connect-src https://feed-pulse.com; style-src 'unsafe-inline'">
+  <title>Visitor map</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --surface: #f9fafb;
+      --line: #e5e7eb;
+      --ink: #111827;
+      --muted: #4b5563;
+      --pin: #257dba;
+      --pin-hover: #1a6699;
+      --pin-halo: #257dba26;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --surface: #1f2937;
+        --line: #374151;
+        --ink: #f3f4f6;
+        --muted: #d1d5db;
+        --pin: #4a9fcf;
+        --pin-hover: #80bde1;
+        --pin-halo: #4a9fcf35;
+      }
+      .world img { filter: brightness(1.22); }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); font: 11px/1.4 system-ui, sans-serif; }
+    main {
+      max-width: 272px;
+      min-height: 164px;
+      margin-inline: auto;
+      padding: 12px 13px 10px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+    }
+    header, footer { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+    h1 { margin: 0; font: 18px/1.1 Georgia, serif; letter-spacing: -.025em; }
+    header span { color: var(--muted); font-size: 9px; letter-spacing: .08em; text-transform: uppercase; }
+    .world { position: relative; margin: 9px 0 7px; isolation: isolate; }
+    .world img { display: block; width: 100%; height: auto; }
+    #markers { position: absolute; inset: 0; }
+    .marker {
+      position: absolute;
+      display: grid;
+      place-items: center;
+      width: 20px;
+      height: 20px;
+      padding: 0;
+      border: 0;
+      border-radius: 50%;
+      background: transparent;
+      transform: translate(-50%, -50%);
+      cursor: pointer;
+    }
+    .marker::before {
+      content: '';
+      width: var(--dot-size);
+      height: var(--dot-size);
+      border: 1px solid var(--surface);
+      border-radius: 50%;
+      background: var(--pin);
+      box-shadow: 0 0 0 2px var(--pin-halo);
+    }
+    .marker:focus-visible, a:focus-visible { outline: 2px solid var(--pin); outline-offset: 2px; }
+    .marker:hover::before { background: var(--pin-hover); }
+    footer { color: var(--muted); font-size: 9px; }
+    footer a { color: inherit; text-decoration: none; white-space: nowrap; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <header><h1>Visitors</h1><span>Last 24h</span></header>
+    <div class="world" role="group" aria-label="World map of recent visitor origins">
+      <!-- Land silhouettes from Natural Earth, 1:110m. Longitude ±180°, latitude 60°S to 84°N. -->
+      <img src="visitor-map-land.webp" alt="" width="720" height="288">
+      <div id="markers"></div>
+    </div>
+    <footer>
+      <span id="summary" aria-live="polite">Visitor locations</span>
+      <a href="https://feed-pulse.com/free-visitor-globe-widget" target="_blank" rel="noopener noreferrer">via FeedPulse</a>
+    </footer>
+  </main>
+  <script>
+    const service = 'https://feed-pulse.com';
+    const site = 'd8b11348-3542-4c14-9f41-a2e0738988dc';
+    const hostname = 'namespace-eri.github.io';
+    const markers = document.getElementById('markers');
+    const summary = document.getElementById('summary');
+
+    async function recordVisit() {
+      if (location.protocol !== 'https:' || location.hostname !== hostname) return;
+
+      await fetch(`${service}/api/track/${site}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        credentials: 'omit',
+        signal: AbortSignal.timeout(3500),
+        body: JSON.stringify({
+          host: hostname,
+          landing_page: '/',
+          title: 'Yuyang Hu’s Homepage',
+          referrer: 'direct',
+          session_id: crypto.randomUUID(),
+        }),
+      });
+    }
+
+    function collectCountries(points) {
+      const countries = new Map();
+      for (const point of points) {
+        const { lat, lng } = point;
+        const name = point.country_name || point.country || point.country_code;
+        if (!name || !Number.isFinite(lat) || !Number.isFinite(lng)) continue;
+        const key = point.country_code || name;
+        const country = countries.get(key) || { name, lat: 0, lng: 0, visits: 0 };
+        country.lat += lat;
+        country.lng += lng;
+        country.visits += 1;
+        countries.set(key, country);
+      }
+      return Array.from(countries.values()).sort((a, b) => b.visits - a.visits);
+    }
+
+    function renderVisits(data) {
+      const countries = collectCountries(data.points);
+      const visits = data.count;
+      const count = Array.isArray(data.countries) ? data.countries.length : countries.length;
+      const totals = visits === 0 ? 'No visits yet' : `${visits} ${visits === 1 ? 'visit' : 'visits'}`;
+      const overview = count ? `${totals} · ${count} ${count === 1 ? 'region' : 'regions'}` : totals;
+      summary.textContent = overview;
+
+      markers.replaceChildren(...countries.map(country => {
+        const lat = country.lat / country.visits;
+        const lng = country.lng / country.visits;
+        const label = `${country.name} · ${country.visits} ${country.visits === 1 ? 'visit' : 'visits'}`;
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'marker';
+        dot.title = label;
+        dot.setAttribute('aria-label', label);
+        dot.style.left = `${Math.min(99, Math.max(1, (lng + 180) / 360 * 100))}%`;
+        dot.style.top = `${Math.min(99, Math.max(1, (84 - lat) / 144 * 100))}%`;
+        dot.style.setProperty('--dot-size', `${Math.min(12, 6 + Math.log2(country.visits))}px`);
+        dot.addEventListener('focus', () => { summary.textContent = label; });
+        dot.addEventListener('click', () => { summary.textContent = label; });
+        dot.addEventListener('blur', () => { summary.textContent = overview; });
+        return dot;
+      }));
+    }
+
+    async function refreshMap() {
+      try {
+        const response = await fetch(`${service}/api/visitor-map/${site}?hours=24&limit=400`, {
+          credentials: 'omit',
+          signal: AbortSignal.timeout(8000),
+        });
+        if (!response.ok) throw new Error('Visitor data unavailable');
+        const data = await response.json();
+        if (!Array.isArray(data.points) || !Number.isFinite(data.count)) throw new Error('Invalid visitor data');
+        renderVisits(data);
+      } catch {
+        summary.textContent = 'Stats unavailable';
+      }
+      setTimeout(refreshMap, 60000);
+    }
+
+    recordVisit().catch(() => {}).then(refreshMap);
+  </script>
+</body>
+</html>
