@@ -1,26 +1,27 @@
 1:"$Sreact.fragment"
-2:I[3719,["17","static/chunks/17-9c04c9413a9f9f1f.js","874","static/chunks/874-6cc630662f3664af.js","862","static/chunks/862-15038af301665bb3.js","177","static/chunks/app/layout-0bf0f8c921d31776.js"],"ThemeProvider"]
-3:I[768,["17","static/chunks/17-9c04c9413a9f9f1f.js","874","static/chunks/874-6cc630662f3664af.js","862","static/chunks/862-15038af301665bb3.js","177","static/chunks/app/layout-0bf0f8c921d31776.js"],"default"]
-4:I[7555,[],""]
-5:I[1295,[],""]
-6:I[2548,["17","static/chunks/17-9c04c9413a9f9f1f.js","874","static/chunks/874-6cc630662f3664af.js","862","static/chunks/862-15038af301665bb3.js","177","static/chunks/app/layout-0bf0f8c921d31776.js"],"default"]
-8:I[9665,[],"MetadataBoundary"]
-a:I[9665,[],"OutletBoundary"]
-d:I[4911,[],"AsyncMetadataOutlet"]
-f:I[9665,[],"ViewportBoundary"]
-11:I[6614,[],""]
+2:I[1073,["651","static/chunks/651-3e2a9ac01510cfec.js","837","static/chunks/837-b91b05c6dc7139b8.js","561","static/chunks/561-f54d18e622d60172.js","177","static/chunks/app/layout-bf3467169c2f9677.js"],"ThemeProvider"]
+3:I[8680,["651","static/chunks/651-3e2a9ac01510cfec.js","837","static/chunks/837-b91b05c6dc7139b8.js","561","static/chunks/561-f54d18e622d60172.js","177","static/chunks/app/layout-bf3467169c2f9677.js"],"default"]
+4:I[7828,[],""]
+5:I[3378,[],""]
+6:I[7230,["651","static/chunks/651-3e2a9ac01510cfec.js","837","static/chunks/837-b91b05c6dc7139b8.js","561","static/chunks/561-f54d18e622d60172.js","177","static/chunks/app/layout-bf3467169c2f9677.js"],"default"]
+8:I[3652,[],"MetadataBoundary"]
+a:I[3652,[],"OutletBoundary"]
+d:I[7644,[],"AsyncMetadataOutlet"]
+f:I[3652,[],"ViewportBoundary"]
+11:I[4907,[],""]
 :HL["/_next/static/css/4c715bd05269b444.css","style"]
-0:{"P":null,"b":"t4ttrDRetpyuH-PFwgGKz","p":"","c":["","cv",""],"i":false,"f":[[["",{"children":[["slug","cv","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/4c715bd05269b444.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"scroll-smooth","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","href":"/favicon.png"}],["$","link",null,{"rel":"dns-prefetch","href":"https://google-fonts.jialeliu.com"}],["$","link",null,{"rel":"preconnect","href":"https://google-fonts.jialeliu.com","crossOrigin":""}],["$","link",null,{"rel":"preload","as":"style","href":"https://google-fonts.jialeliu.com/css2?family=Inter:wght@300;400;500;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap"}],["$","link",null,{"rel":"stylesheet","id":"gfonts-css","href":"https://google-fonts.jialeliu.com/css2?family=Inter:wght@300;400;500;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap","media":"print"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n              (function(){\n                var l = document.getElementById('gfonts-css');\n                if (!l) return;\n                if (l.media !== 'all') {\n                  l.addEventListener('load', function(){ try { l.media = 'all'; } catch(e){} });\n                }\n              })();\n            "}}],["$","noscript",null,{"children":["$","link",null,{"rel":"stylesheet","href":"https://google-fonts.jialeliu.com/css2?family=Inter:wght@300;400;500;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap"}]}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n              try {\n                const theme = localStorage.getItem('theme-storage');\n                const parsed = theme ? JSON.parse(theme) : null;\n                const setting = parsed?.state?.theme || 'system';\n                const prefersDark = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;\n                const effective = setting === 'dark' ? 'dark' : (setting === 'light' ? 'light' : (prefersDark ? 'dark' : 'light'));\n                var root = document.documentElement;\n                root.classList.add(effective);\n                root.setAttribute('data-theme', effective);\n              } catch (e) {\n                var root = document.documentElement;\n                root.classList.add('light');\n                root.setAttribute('data-theme', 'light');\n              }\n            "}}]]}],["$","body",null,{"className":"font-sans antialiased","children":["$","$L2",null,{"children":[["$","$L3",null,{"items":[{"title":"About","type":"page","target":"about","href":"/"},{"title":"Publications","type":"page","target":"publications","href":"/publications"},{"title":"Awards","type":"page","target":"awards","href":"/awards"},{"title":"Services","type":"page","target":"services","href":"/services"},{"title":"CV","type":"page","target":"cv","href":"/cv"}],"siteTitle":"Yuyang Hu's Homepage","enableOnePageMode":false}],["$","main",null,{"className":"min-h-screen pt-16 lg:pt-20","children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L6",null,{"lastUpdated":"September 12, 2026"}]]}]}]]}]]}],{"children":[["slug","cv","d"],["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L7",["$","$L8",null,{"children":"$L9"}],null,["$","$La",null,{"children":["$Lb","$Lc",["$","$Ld",null,{"promise":"$@e"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","OBkTYv5GYO0gXsqq26AE-",{"children":[["$","$Lf",null,{"children":"$L10"}],null]}],null]}],false]],"m":"$undefined","G":["$11","$undefined"],"s":false,"S":true}
+0:{"P":null,"b":"mB0p3o2ke5se9u8HTiago","p":"","c":["","cv",""],"i":false,"f":[[["",{"children":[["slug","cv","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/4c715bd05269b444.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"scroll-smooth","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","href":"/favicon.png"}],["$","link",null,{"rel":"dns-prefetch","href":"https://google-fonts.jialeliu.com"}],["$","link",null,{"rel":"preconnect","href":"https://google-fonts.jialeliu.com","crossOrigin":""}],["$","link",null,{"rel":"preload","as":"style","href":"https://google-fonts.jialeliu.com/css2?family=Inter:wght@300;400;500;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap"}],["$","link",null,{"rel":"stylesheet","id":"gfonts-css","href":"https://google-fonts.jialeliu.com/css2?family=Inter:wght@300;400;500;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap","media":"print"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n              (function(){\n                var l = document.getElementById('gfonts-css');\n                if (!l) return;\n                if (l.media !== 'all') {\n                  l.addEventListener('load', function(){ try { l.media = 'all'; } catch(e){} });\n                }\n              })();\n            "}}],["$","noscript",null,{"children":["$","link",null,{"rel":"stylesheet","href":"https://google-fonts.jialeliu.com/css2?family=Inter:wght@300;400;500;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap"}]}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n              try {\n                const theme = localStorage.getItem('theme-storage');\n                const parsed = theme ? JSON.parse(theme) : null;\n                const setting = parsed?.state?.theme || 'system';\n                const prefersDark = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;\n                const effective = setting === 'dark' ? 'dark' : (setting === 'light' ? 'light' : (prefersDark ? 'dark' : 'light'));\n                var root = document.documentElement;\n                root.classList.add(effective);\n                root.setAttribute('data-theme', effective);\n              } catch (e) {\n                var root = document.documentElement;\n                root.classList.add('light');\n                root.setAttribute('data-theme', 'light');\n              }\n            "}}]]}],["$","body",null,{"className":"font-sans antialiased","children":["$","$L2",null,{"children":[["$","$L3",null,{"items":[{"title":"About","type":"page","target":"about","href":"/"},{"title":"Publications","type":"page","target":"publications","href":"/publications"},{"title":"Awards","type":"page","target":"awards","href":"/awards"},{"title":"Services","type":"page","target":"services","href":"/services"},{"title":"CV","type":"page","target":"cv","href":"/cv"}],"siteTitle":"Yuyang Hu's Homepage","enableOnePageMode":false}],["$","main",null,{"className":"min-h-screen pt-16 lg:pt-20","children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L6",null,{"lastUpdated":"December 4, 2026"}]]}]}]]}]]}],{"children":[["slug","cv","d"],["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L7",["$","$L8",null,{"children":"$L9"}],null,["$","$La",null,{"children":["$Lb","$Lc",["$","$Ld",null,{"promise":"$@e"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","zhg084BjM7I5wR-B7WCU_",{"children":[["$","$Lf",null,{"children":"$L10"}],null]}],null]}],false]],"m":"$undefined","G":["$11","$undefined"],"s":false,"S":true}
 12:"$Sreact.suspense"
-13:I[4911,[],"AsyncMetadata"]
-15:I[4059,["17","static/chunks/17-9c04c9413a9f9f1f.js","178","static/chunks/178-595a94b9af1e67b5.js","748","static/chunks/748-fe856bf1d95da13c.js","182","static/chunks/app/%5Bslug%5D/page-36e28611c9024762.js"],"default"]
+13:I[7644,[],"AsyncMetadata"]
+15:I[7073,["651","static/chunks/651-3e2a9ac01510cfec.js","206","static/chunks/206-6198ed4cda8d5a82.js","2","static/chunks/2-020198c640d400a6.js","182","static/chunks/app/%5Bslug%5D/page-a42953ca3fea30b2.js"],"default"]
 9:["$","$12",null,{"fallback":null,"children":["$","$L13",null,{"promise":"$@14"}]}]
-16:T191a,# Yuyang Hu
+16:T2452,# Yuyang Hu
 
 📧 yuyang.hu@ruc.edu.cn  
 📞 (+86) 133-0917-7613  
 🔗 GitHub: https://github.com/namespace-ERI  
 🎓 Google Scholar: https://scholar.google.com/citations?user=_t-3ipgAAAAJ  
+X (Twitter) · [@namespace_ERI](https://x.com/namespace_ERI)
 
 ---
 
@@ -43,21 +44,87 @@ GPA: 3.63 / 4.0
 - Large Language Models (LLMs)
 - Long-Horizon Agents
 - Self-Evolving Agents, Agent Memory, and AutoResearch Agents
+- Coding Agents
 - Information Retrieval
 
 ---
 
 ## Experience
 
-**Shanghai Artificial Intelligence Laboratory**, Shanghai  
+**Shanghai AI Laboratory**, Shanghai  
 *Research Intern, LLM Center*  
 **August 2026 – Present**  
 Mentor: [Prof. Tao Gui](https://guitaowufeng.github.io/)  
-Research focus: ML Coding
+Coding Lead, including ML Coding, SWE Coding, and Visual Coding.
+
+**Beijing Academy of Artificial Intelligence (BAAI)**, Beijing  
+*Research Intern, Information Retrieval and Knowledge Computing Group*  
+**February 2026 – August 2026**  
+Research on agent memory and autonomous research with Zheng Liu.
 
 ---
 
 ## Publications
+
+- **EvoMM: Reinforced Self-Evolving Multimodal Agentic Memory**  
+  *NeurIPS 2026*  
+  Tong Zhao, Chenghao Zhang, Yucheng Tian, **Yuyang Hu**, Yutao Zhu, Zhicheng Dou  
+  [OpenReview](https://openreview.net/forum?id=vfFhl0Fozp)
+
+- **Agentic Harness Engineering Beta: Requirement-Centered Evolution of Agent Harnesses**  
+  *arXiv, 2026*  
+  Jiahang Lin, Jiahao Chen, Yiding Wang, …, **Yuyang Hu**, et al.  
+  [arXiv](https://arxiv.org/abs/2611.24924)
+
+- **Sage S2.1 Flash Technical Report**  
+  *arXiv, 2026*  
+  Kun Cai, Haodong Chen, Guangran Cheng, …, **Yuyang Hu**, et al.  
+  [arXiv](https://arxiv.org/abs/2611.21072)
+
+- **ARE-bench: Benchmarking Agents' Research Ability in Real-World Researcher Sessions and Workspaces**  
+  *arXiv, 2026*  
+  Jiahang Lin, Wanying Ren, Wanghan Xu, …, **Yuyang Hu**, et al.  
+  [arXiv](https://arxiv.org/abs/2611.14364)
+
+- **ToolSpace: Scaling Tool-Centric Environment Synthesis for Long-Horizon Agents**  
+  *arXiv, 2026*  
+  Guanting Dong, Zhichao Sun, Xinyu Yang, …, **Yuyang Hu**, et al.  
+  [arXiv](https://arxiv.org/abs/2611.05036)
+
+- **CoworkOS: Scaling Agent Coworkers for Real-world Automation**  
+  *arXiv, 2026*  
+  Jiajie Jin, Guanting Dong, Chengjun Pan, …, **Yuyang Hu**, et al.  
+  [arXiv](https://arxiv.org/abs/2611.03178)
+
+- **Memory Tax: Dissecting the Net Value of Agent Memory**  
+  *arXiv, 2026*  
+  Xuan He, Sining Zhoubian, Ruozhen Yang, …, **Yuyang Hu**, et al.  
+  [arXiv](https://arxiv.org/abs/2610.34073)
+
+- **Agent-Reflex: Teaching Language Agents to Act Reflectively**  
+  *arXiv, 2026*  
+  Guanting Dong, Xinyu Yang, Jiajie Jin, **Yuyang Hu**, et al.  
+  [arXiv](https://arxiv.org/abs/2610.17953)
+
+- **AgentSWE: Can Coding Agents Build the Agent You Actually Want?**  
+  *arXiv, 2026*  
+  Jiahao Wang, Hongjin Qian, **Yuyang Hu**, Jiajun Zhang, Zheng Liu  
+  [arXiv](https://arxiv.org/abs/2610.13361)
+
+- **AREX-2: Advancing Self-Improving Agents through Long-Horizon Reflective Tasks**  
+  *arXiv, 2026*  
+  Hongjin Qian, Chaofan Li, Kun Luo, …, **Yuyang Hu**, et al.  
+  [arXiv](https://arxiv.org/abs/2609.38288)
+
+- **Learn Now, Use Next, Trust Later: Prequential Test-Time Learning for LLM Agents**  
+  *arXiv, 2026*  
+  Tong Zhao, Reed Li, **Yuyang Hu**, Yutao Zhu, Haijin Liang, Haibo Shi, Yu Lu, Zhicheng Dou  
+  [arXiv](https://arxiv.org/abs/2609.35911)
+
+- **Atria Dawn: The Dawn of Agentic Superintelligence**  
+  *arXiv, 2026*  
+  Honglin Guo, Tao Gui, Kun Cai, …, **Yuyang Hu**, et al.  
+  [arXiv](https://arxiv.org/abs/2609.15818)
 
 - **Repo-To-Skill: Distilling GitHub Repositories Into AI4AI Skills**  
   *arXiv, 2026*  
@@ -71,7 +138,7 @@ Research focus: ML Coding
 
 - **OPOD: On-Policy Omni Distillation**  
   *arXiv, 2026*  
-  Tong Zhao, **Yuyang Hu**, Reed Li, Yu Lu, Haibo Shi, Yutao Zhu, Zhicheng Dou  
+  Tong Zhao, **Yuyang Hu**, Yutao Zhu, Reed Li, Haijin Liang, Haibo Shi, Yu Lu, Zhicheng Dou  
   [arXiv](https://arxiv.org/abs/2607.20918)
 
 - **Towards Long-Horizon Agents: A Survey**  
@@ -90,9 +157,9 @@ Research focus: ML Coding
   [arXiv](https://arxiv.org/abs/2606.11926)
 
 - **From Player to Master: Enhancing Test-Time Learning of LLM Agents via Reinforcement Learning over Memory**  
-  *arXiv, 2026*  
-  Yishuo Cai, Xingyu Guo, Xuancheng Huang, Jinhua Du, Can Huang et al., **Yuyang Hu**, et al.  
-  [arXiv](https://arxiv.org/abs/2606.08656)
+  *ICML 2026*  
+  Yishuo Cai, Xingyu Guo, Xuancheng Huang, …, **Yuyang Hu**, et al.  
+  [PMLR](https://proceedings.mlr.press/v306/cai26b.html)
 
 - **From Prompt Injection to Persistent Control: Defending Agentic Harness Against Trojan Backdoors**  
   *arXiv, 2026*  
@@ -123,11 +190,11 @@ Research focus: ML Coding
 - **Memory Matters More: Event-Centric Memory as a Logic Map for Agent Searching and Reasoning**  
   *ACL 2026 Findings*  
   **Yuyang Hu**, Jiongnan Liu, Jiejun Tan, Yutao Zhu, Zhicheng Dou  
-  [arXiv](https://arxiv.org/abs/2601.04726)  
+  [ACL Anthology](https://aclanthology.org/2026.findings-acl.1123/)  
   > We propose *CompassMem*, an event-centric memory framework that moves beyond memory as a passive external database. Memory is organized into events and connected via explicit logical relations to form an event graph, enabling goal-oriented memory retrieval and long-horizon reasoning.
 
 - **Pretrain Once, Finetune Repeatedly: Toward Reusable Pretrained Models for Generative Retrieval**  
-  *Under Review (SIGIR 2026)*  
+  *Manuscript*  
   **Yuyang Hu**, Yujia Zhou, Xiaoxi Li, Tong Zhao, Zhicheng Dou  
   > We investigate cross-domain pretraining for generative retrieval, analyzing the impact of model architecture, parameter scale, and data scale. We propose *PreGR*, a reusable pretraining framework with a two-stage synthetic query filtering strategy that reduces reliance on domain-specific synthetic data and repeated training.
 
