@@ -143,13 +143,13 @@
   <script>
     const service = 'https://feed-pulse.com';
     const site = 'd8b11348-3542-4c14-9f41-a2e0738988dc';
-    const hostname = 'namespace-eri.github.io';
+    const trackedHosts = ['yuyanghu.top', 'www.yuyanghu.top', 'namespace-eri.github.io'];
     const markers = document.getElementById('markers');
     const summary = document.getElementById('summary');
     const centers = JSON.parse(document.getElementById('region-centers').textContent);
 
     async function recordVisit() {
-      if (location.protocol !== 'https:' || location.hostname !== hostname) return;
+      if (location.protocol !== 'https:' || !trackedHosts.includes(location.hostname)) return;
 
       await fetch(`${service}/api/track/${site}`, {
         method: 'POST',
@@ -157,7 +157,7 @@
         credentials: 'omit',
         signal: AbortSignal.timeout(3500),
         body: JSON.stringify({
-          host: hostname,
+          host: location.hostname,
           landing_page: '/',
           title: 'Yuyang Hu’s Homepage',
           referrer: 'direct',
